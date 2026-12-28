@@ -1,0 +1,15 @@
+1. Which day has the highest average total bill?
+- Analyse the average bill amount for each day.
+- Identify the day with the highest and lowest average bill.
+- Visualize using a Bar Chart.
+
+2. Does the total bill amount affect the tip amount?
+- Analyse the relationship between total bill and tip.
+- Find whether customers with higher bills give higher tips.
+- Visualize using a Scatter Plot.
+
+3. Which group size gives the highest average tip?
+- Analyse tips based on the number of people at the table.
+- Compare the average tip for different group sizes.
+- Identify which group size gives the highest average tip.
+- Visualize using a Bar Chart.
